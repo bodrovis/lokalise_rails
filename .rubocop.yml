@@ -76,9 +76,6 @@ RSpec/ExampleLength:
 RSpec/MultipleMemoizedHelpers:
   Max: 10
 
-Gemspec/DevelopmentDependencies:
-  EnforcedStyle: gemspec
-
 RSpec/SpecFilePathFormat:
   Exclude:
     - spec/lib/generators/lokalise_rails/**/*.rb

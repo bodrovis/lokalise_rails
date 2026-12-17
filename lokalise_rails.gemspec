@@ -24,14 +24,6 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'lokalise_manager', '~> 8.0'
   spec.add_dependency 'zeitwerk', '~> 2.4'
 
-  spec.add_development_dependency 'rake', '~> 13.0'
-  spec.add_development_dependency 'rspec', '~> 3.13'
-  spec.add_development_dependency 'rubocop', '~> 1.0'
-  spec.add_development_dependency 'rubocop-performance', '~> 1.5'
-  spec.add_development_dependency 'rubocop-rake', '~> 0.7'
-  spec.add_development_dependency 'rubocop-rspec', '~> 3.0'
-  spec.add_development_dependency 'simplecov', '~> 1.0'
-
   spec.metadata = {
     'rubygems_mfa_required' => 'true',
     'bug_tracker_uri' => 'https://github.com/bodrovis/lokalise_rails/issues',
