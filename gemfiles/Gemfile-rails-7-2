@@ -1,10 +1,11 @@
-source "https://rubygems.org"
+# frozen_string_literal: true
 
-gemspec path: ".."
+source 'https://rubygems.org'
+
+gemspec path: '..'
+
+eval_gemfile 'shared.gemfile'
 
 group :test do
-  gem 'tzinfo-data', platforms: %i[windows jruby]
-  gem 'dotenv', '~> 3.0'
   gem 'rails', '~> 7.2'
-  gem 'webmock', '~> 3.14'
 end
