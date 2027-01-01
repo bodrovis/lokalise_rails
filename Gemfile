@@ -15,5 +15,5 @@ group :development, :test do
   gem 'rubocop-rspec', '~> 3.0'
   gem 'simplecov', '~> 1.0'
   gem 'tzinfo-data', platforms: %i[windows jruby]
-  gem 'webmock', '~> 5.1'
+  gem 'webmock', '~> 6.0'
 end
